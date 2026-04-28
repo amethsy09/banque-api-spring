@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: banque-api
+
+springdoc:
+  api-doc:
+    path: /api-doc
+
+server:
+  port: 8081
